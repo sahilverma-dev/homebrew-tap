@@ -1,8 +1,8 @@
 cask "thaila" do
-  version "1.0.0-beta.2"
-  sha256 "ca044918840abf7d80e9fa19cb331d9e4105937a702766412883951c95055de1"
+  version "1.0.0-beta.3"
+  sha256 "bf484e07748fb9cf2e114371e399650793c5029867cbefcfc977c806d7a1a4d7"
 
-  url "https://github.com/sahilverma-dev/thaila/releases/download/v#{version}/Thaila-1.0.0.dmg"
+  url "https://github.com/sahilverma-dev/thaila/releases/download/v#{version}/Thaila-#{version}.dmg"
   name "Thaila"
   desc "Open-source floating drop shelf for macOS"
   homepage "https://github.com/sahilverma-dev/thaila"
